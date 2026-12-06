@@ -17,12 +17,12 @@
 
 <p align="center">
   <!-- Add your prototype image here -->
-  <img src="docs/prototype.jpg" alt="Smart Bike Anti-Theft System Prototype" width="700">
+  <img src="project.png" alt="Smart Bike Anti-Theft System Prototype" width="700">
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <em>Hardware prototype — replace this image with your actual project photograph.</em>
-</p>
+</p> -->
 
 ## 📖 Overview
 
